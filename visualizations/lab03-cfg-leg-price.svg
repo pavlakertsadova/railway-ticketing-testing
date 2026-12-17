@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 802 758" width="802" height="758" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-label="Control flow graph of PriceCalculator.legPrice(train, railCard, withChild)">
+<style>
+  .surface { fill: #fcfcfb; }
+  .node { fill: #f1f0ec; stroke: #52514e; stroke-width: 1.5; }
+  .decision { fill: #e3eefb; stroke: #2a78d6; stroke-width: 1.5; }
+  .edge { fill: none; stroke: #52514e; stroke-width: 1.5; stroke-linejoin: round; }
+  .arrow { fill: #52514e; }
+  .primary { fill: #0b0b0b; }
+  .secondary { fill: #52514e; }
+  .branch { fill: #0b0b0b; font-weight: 600; }
+  .code { fill: #0b0b0b; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #1a1a19; }
+    .node { fill: #2a2a28; stroke: #c3c2b7; }
+    .decision { fill: #1d2d42; stroke: #3987e5; }
+    .edge { stroke: #c3c2b7; }
+    .arrow { fill: #c3c2b7; }
+    .primary, .branch, .code { fill: #f0efec; }
+    .secondary { fill: #c3c2b7; }
+  }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow" d="M0 0 L10 5 L0 10 z"/></marker></defs>
+<rect class="surface" width="802" height="758"/>
+<text class="primary" x="24" y="34" font-size="18" font-weight="600">CFG: PriceCalculator.legPrice(train, railCard, withChild)</text>
+<text class="secondary" x="24" y="58" font-size="13">Cyclomatic complexity V(G) = 5 (4 decisions + 1)</text>
+<line class="edge" x1="115.0" y1="146.0" x2="115.0" y2="184.0" marker-end="url(#arrow)"/>
+<line class="edge" x1="129.1" y1="212.5" x2="209.2" y2="266.4" marker-end="url(#arrow)"/>
+<text class="branch" x="151.6" y="243.7" font-size="12" text-anchor="middle">T</text>
+<line class="edge" x1="115.0" y1="220.0" x2="115.0" y2="332.0" marker-end="url(#arrow)"/>
+<text class="branch" x="105.0" y="263.2" font-size="12" text-anchor="middle">F</text>
+<line class="edge" x1="210.9" y1="286.5" x2="130.8" y2="340.4" marker-end="url(#arrow)"/>
+<line class="edge" x1="129.1" y1="360.5" x2="209.2" y2="414.4" marker-end="url(#arrow)"/>
+<text class="branch" x="151.6" y="391.7" font-size="12" text-anchor="middle">T</text>
+<line class="edge" x1="115.0" y1="368.0" x2="115.0" y2="480.0" marker-end="url(#arrow)"/>
+<text class="branch" x="105.0" y="411.2" font-size="12" text-anchor="middle">F</text>
+<line class="edge" x1="210.9" y1="434.5" x2="130.8" y2="488.4" marker-end="url(#arrow)"/>
+<line class="edge" x1="129.1" y1="508.5" x2="209.2" y2="562.4" marker-end="url(#arrow)"/>
+<text class="branch" x="151.6" y="539.7" font-size="12" text-anchor="middle">T</text>
+<line class="edge" x1="115.0" y1="516.0" x2="115.0" y2="554.0" marker-end="url(#arrow)"/>
+<text class="branch" x="105.0" y="533.3" font-size="12" text-anchor="middle">F</text>
+<line class="edge" x1="214.9" y1="586.6" x2="126.3" y2="705.8" marker-end="url(#arrow)"/>
+<line class="edge" x1="115.0" y1="590.0" x2="115.0" y2="628.0" marker-end="url(#arrow)"/>
+<text class="branch" x="105.0" y="607.3" font-size="12" text-anchor="middle">T</text>
+<polyline class="edge" points="98.0,573.0 64.0,573.0 64.0,721.0 96.0,721.0" marker-end="url(#arrow)"/>
+<text class="branch" x="82.0" y="567.0" font-size="12" text-anchor="middle">F</text>
+<line class="edge" x1="115.0" y1="664.0" x2="115.0" y2="702.0" marker-end="url(#arrow)"/>
+<circle class="node" cx="115.0" cy="129.0" r="17"/>
+<text class="primary" x="115.0" y="133.5" font-size="13" font-weight="600" text-anchor="middle">1</text>
+<polygon class="decision" points="115.0,182.0 136.0,203.0 115.0,224.0 94.0,203.0"/>
+<text class="primary" x="115.0" y="207.5" font-size="13" font-weight="600" text-anchor="middle">2</text>
+<circle class="node" cx="225.0" cy="277.0" r="17"/>
+<text class="primary" x="225.0" y="281.5" font-size="13" font-weight="600" text-anchor="middle">3</text>
+<polygon class="decision" points="115.0,330.0 136.0,351.0 115.0,372.0 94.0,351.0"/>
+<text class="primary" x="115.0" y="355.5" font-size="13" font-weight="600" text-anchor="middle">4</text>
+<circle class="node" cx="225.0" cy="425.0" r="17"/>
+<text class="primary" x="225.0" y="429.5" font-size="13" font-weight="600" text-anchor="middle">5</text>
+<polygon class="decision" points="115.0,478.0 136.0,499.0 115.0,520.0 94.0,499.0"/>
+<text class="primary" x="115.0" y="503.5" font-size="13" font-weight="600" text-anchor="middle">6</text>
+<circle class="node" cx="225.0" cy="573.0" r="17"/>
+<text class="primary" x="225.0" y="577.5" font-size="13" font-weight="600" text-anchor="middle">7</text>
+<polygon class="decision" points="115.0,552.0 136.0,573.0 115.0,594.0 94.0,573.0"/>
+<text class="primary" x="115.0" y="577.5" font-size="13" font-weight="600" text-anchor="middle">8</text>
+<circle class="node" cx="115.0" cy="647.0" r="17"/>
+<text class="primary" x="115.0" y="651.5" font-size="13" font-weight="600" text-anchor="middle">9</text>
+<circle class="node" cx="115.0" cy="721.0" r="17"/><circle class="node" cx="115.0" cy="721.0" r="13"/>
+<text class="primary" x="115.0" y="725.5" font-size="13" font-weight="600" text-anchor="middle">10</text>
+<text class="secondary" x="330" y="110" font-size="12" font-weight="600">NODE</text><text class="secondary" x="374" y="110" font-size="12" font-weight="600">CODE</text>
+<text class="primary" x="338" y="134" font-size="13" font-weight="600">1</text><text class="code" x="374" y="134" font-size="12">price = baseFare(train); time = train.departure()</text>
+<text class="primary" x="338" y="158" font-size="13" font-weight="600">2</text><text class="code" x="374" y="158" font-size="12">if ((time &gt;= 09:30 &amp;&amp; time &lt;= 16:00) || time &gt; 19:30)</text>
+<text class="primary" x="338" y="182" font-size="13" font-weight="600">3</text><text class="code" x="374" y="182" font-size="12">price = price * 0.95   // saver</text>
+<text class="primary" x="338" y="206" font-size="13" font-weight="600">4</text><text class="code" x="374" y="206" font-size="12">if (railCard == OVER_60S)</text>
+<text class="primary" x="338" y="230" font-size="13" font-weight="600">5</text><text class="code" x="374" y="230" font-size="12">price = price * 0.66</text>
+<text class="primary" x="338" y="254" font-size="13" font-weight="600">6</text><text class="code" x="374" y="254" font-size="12">if (withChild &amp;&amp; railCard == FAMILY)</text>
+<text class="primary" x="338" y="278" font-size="13" font-weight="600">7</text><text class="code" x="374" y="278" font-size="12">price = price * 0.50</text>
+<text class="primary" x="338" y="302" font-size="13" font-weight="600">8</text><text class="code" x="374" y="302" font-size="12">else if (withChild)</text>
+<text class="primary" x="338" y="326" font-size="13" font-weight="600">9</text><text class="code" x="374" y="326" font-size="12">price = price * 0.90</text>
+<text class="primary" x="338" y="350" font-size="13" font-weight="600">10</text><text class="code" x="374" y="350" font-size="12">return price rounded half-up to 0.01</text>
+<polygon class="decision" points="344.0,380 354.0,390 344.0,400 334.0,390"/><text class="secondary" x="362.0" y="394" font-size="12">decision</text>
+<circle class="node" cx="444.0" cy="390" r="9"/><text class="secondary" x="462.0" y="394" font-size="12">statement</text>
+<circle class="node" cx="554.0" cy="390" r="9"/><circle class="node" cx="554.0" cy="390" r="5"/><text class="secondary" x="572.0" y="394" font-size="12">exit (return / throw)</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">State transition diagram of a reservation</title>
+<desc id="desc">A reservation is created in state ACTIVE. ACTIVE can be changed (stays ACTIVE), cancelled (CANCELLED), or reach the departure of its train: a one-way trip goes to COMPLETED, a round trip goes to TRAVELLING and then to COMPLETED when the return train departs. In CANCELLED, TRAVELLING and COMPLETED, change and cancel are rejected.</desc>
+<style>
+  .surface { fill: #fcfcfb; }
+  .state { fill: #e3eefb; stroke: #2a78d6; stroke-width: 1.5; }
+  .final { fill: #f1f0ec; stroke: #52514e; stroke-width: 1.5; }
+  .edge { fill: none; stroke: #52514e; stroke-width: 1.5; }
+  .arrow, .start { fill: #52514e; }
+  .primary { fill: #0b0b0b; }
+  .secondary { fill: #52514e; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #1a1a19; }
+    .state { fill: #1d2d42; stroke: #3987e5; }
+    .final { fill: #2a2a28; stroke: #c3c2b7; }
+    .edge { stroke: #c3c2b7; }
+    .arrow, .start { fill: #c3c2b7; }
+    .primary { fill: #f0efec; }
+    .secondary { fill: #c3c2b7; }
+  }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arrow" d="M0 0 L10 5 L0 10 z"/></marker></defs>
+<rect class="surface" width="760" height="420"/>
+<text class="primary" x="24" y="34" font-size="18" font-weight="600">ST-1: Reservation life cycle</text>
+<text class="secondary" x="24" y="56" font-size="13">States as the customer sees them; events are user actions or the clock reaching a departure time</text>
+
+<!-- start -->
+<circle class="start" cx="60" cy="184" r="9"/>
+<line class="edge" x1="69" y1="184" x2="158" y2="184" marker-end="url(#arrow)"/>
+<text class="primary" x="112" y="176" font-size="12" text-anchor="middle">create</text>
+<text class="secondary" x="112" y="204" font-size="11" text-anchor="middle">T1</text>
+
+<!-- ACTIVE -->
+<rect class="state" x="160" y="160" width="140" height="48" rx="10"/>
+<text class="primary" x="230" y="189" font-size="14" font-weight="600" text-anchor="middle">ACTIVE</text>
+<path class="edge" d="M205 160 C 200 104, 260 104, 255 158" marker-end="url(#arrow)"/>
+<text class="primary" x="230" y="104" font-size="12" text-anchor="middle">change (T2)</text>
+
+<!-- CANCELLED -->
+<rect class="final" x="540" y="80" width="170" height="48" rx="10"/>
+<text class="primary" x="625" y="109" font-size="14" font-weight="600" text-anchor="middle">CANCELLED</text>
+<line class="edge" x1="300" y1="172" x2="538" y2="110" marker-end="url(#arrow)"/>
+<text class="primary" x="420" y="128" font-size="12" text-anchor="middle">cancel (T3)</text>
+
+<!-- COMPLETED -->
+<rect class="final" x="540" y="270" width="170" height="48" rx="10"/>
+<text class="primary" x="625" y="299" font-size="14" font-weight="600" text-anchor="middle">COMPLETED</text>
+<line class="edge" x1="300" y1="198" x2="538" y2="282" marker-end="url(#arrow)"/>
+<text class="primary" x="438" y="220" font-size="12" text-anchor="middle">one-way: train departs (T4)</text>
+
+<!-- TRAVELLING -->
+<rect class="state" x="160" y="320" width="140" height="48" rx="10"/>
+<text class="primary" x="230" y="349" font-size="14" font-weight="600" text-anchor="middle">TRAVELLING</text>
+<line class="edge" x1="230" y1="208" x2="230" y2="318" marker-end="url(#arrow)"/>
+<text class="primary" x="240" y="252" font-size="12">round trip:</text>
+<text class="primary" x="240" y="268" font-size="12">outbound departs (T5)</text>
+<line class="edge" x1="300" y1="344" x2="538" y2="300" marker-end="url(#arrow)"/>
+<text class="primary" x="430" y="348" font-size="12" text-anchor="middle">return train departs (T6)</text>
+
+<text class="secondary" x="24" y="402" font-size="12">Change and cancel are possible only in ACTIVE. In every other state they are rejected (N2–N7).</text>
+</svg>
